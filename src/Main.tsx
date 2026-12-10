@@ -262,10 +262,10 @@ export const Main: React.FC = () => {
         {/* speaker (matted) */}
         <AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: '50% 75%'}}>
           <OffthreadVideo
-            src={staticFile('person.mov')}
+            src={staticFile('person_v2.mov')}
             transparent
             muted
-            style={{width: '100%', height: '100%', filter: 'contrast(1.06) saturate(1.05) brightness(0.98)'}}
+            style={{width: '100%', height: '100%'}}
           />
         </AbsoluteFill>
         {/* grade + vignette */}
