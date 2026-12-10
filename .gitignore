@@ -5,3 +5,5 @@ out/
 Exports/*
 !Exports/.gitkeep
 .DS_Store
+public/person.mov
+public/voice.wav
